@@ -1,5 +1,6 @@
 **Treinamentos**
 
+[Getting Started with DigitalOcean](https://docs.digitalocean.com/products/getting-started/) <br>
 [Tutorials](https://www.digitalocean.com/community/tutorials) <br>
 
 [Curso Digital Ocean](https://www.youtube.com/watch?v=eu6DCSv95MQ&list=PLVKPmJRbmf2Rb2KwvGzRP1eBhQCWrRbhE) <br>
