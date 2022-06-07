@@ -16,3 +16,5 @@
 [HashiCorp Terraform na Prática com Digital Ocean [v0.15.0]](https://www.udemy.com/course/terraform-na-pratica/) <br>
 
 **Outros**
+
+[DigitalOcean 2020 | How To Add Domains & Host Multiple Websites On Single DigitalOcean Droplet Nginx](https://www.youtube.com/watch?v=HmYpodx3qkM) <br>
