@@ -6,6 +6,7 @@
 [Curso Digital Ocean](https://www.youtube.com/watch?v=eu6DCSv95MQ&list=PLVKPmJRbmf2Rb2KwvGzRP1eBhQCWrRbhE) <br>
 [Conheça mais sobre a DigitalOcean](https://www.youtube.com/watch?v=NbRSr6TvL2U) <br>
 [Aprenda a instanciar servidores na DigitalOcean](https://www.udemy.com/course/aprenda-a-instanciar-servidores-na-digitalocean/) <br>
+[Building a Minimal, Production Ready Infrastructure on DigitalOcean](https://www.youtube.com/watch?v=Q3Dxtkgsh9I) <br>
 [Veja como é simples usar o Servidor da Digital Ocean](https://www.youtube.com/watch?v=VE8u1NnVnvI) <br>
 [Como hospedar seu site na Digital Ocean simples e fácil](https://www.youtube.com/watch?v=i-2ypL2OusU) <br>
 [Convite Curso Gratuito de Deploy na Digital Ocean - 2021](https://www.youtube.com/watch?v=fIWt53Wu-rw&list=PLVSNL1PHDWvTEyRY5vbr9EfLMGsn5xLeJ) <br>
